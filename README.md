@@ -1,4 +1,4 @@
-# Hi 👋, I'm Helmut Hums
+# Hey there 👋,My name is Helmut
 
 ### Data Science & Analytics · Data Engineering · AI/ML · Backend Development
 
