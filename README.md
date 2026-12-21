@@ -1,4 +1,4 @@
-# Hey there 👋,My name is Helmut
+# Hey there, I'm Helmut! 👋
 
 ### Data Science & Analytics · Data Engineering · AI/ML · Backend Development
 
@@ -17,25 +17,27 @@ I'm from Austria, based in the Tokyo area, Japan 🇯🇵. I enjoy working with 
 
 **Data Science, Analytics & Machine Learning**
 
-![Skills](https://go-skill-icons.vercel.app/api/icons?i=python,pandas,numpy,jupyter,scikitlearn,tensorflow,plotly)
+![Skills](https://skillicons.dev/icons?i=py,sklearn,tensorflow)
 
-SQL · Keras · statsmodels
+SQL · pandas · NumPy · Jupyter · Keras · Plotly · statsmodels
 
 **Data Engineering, Backend & Cloud**
 
-![Skills](https://go-skill-icons.vercel.app/api/icons?i=fastapi,postgresql,supabase,gcp,bigquery,docker)
+![Skills](https://skillicons.dev/icons?i=fastapi,postgres,supabase,gcp,docker)
 
-REST APIs · Alembic · Database Migrations
+BigQuery · REST APIs · Alembic · Database Migrations
 
 **Development & Testing**
 
-![Skills](https://go-skill-icons.vercel.app/api/icons?i=git,github,pytest)
+![Skills](https://skillicons.dev/icons?i=git,github)
 
-uv · Git Workflows · Unit Testing
+pytest · uv · Git Workflows · Unit Testing
 
 **Additional Project Technologies**
 
-![Skills](https://go-skill-icons.vercel.app/api/icons?i=react,typescript,vite,streamlit)
+![Skills](https://skillicons.dev/icons?i=react,ts,vite)
+
+Streamlit
 
 ### Featured Projects
 
