@@ -1,16 +1,46 @@
-## Hi there 👋
+# Hi 👋, I'm Helmut Hums
 
-<!--
-**heru-jp/heru-jp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Science & Analytics · Data Engineering · AI/ML · Backend Development
 
-Here are some ideas to get you started:
+I'm from Austria, based in the Tokyo area, Japan 🇯🇵. I enjoy working with data, building machine learning solutions and developing backend systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Data Science & AI graduate from Le Wagon Tokyo
+- 🎓 BA in Japanese Studies, University of Vienna
+- 🌱 Currently building projects with Python, SQL, FastAPI and cloud technologies
+- 🌏 German (native), English (TOEFL iBT 101), Japanese (JLPT N2)
+
+### Connect with me
+
+[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/hhums/)
+
+### Languages & Tools
+
+**Data Science, Analytics & Machine Learning**
+
+![Skills](https://go-skill-icons.vercel.app/api/icons?i=python,pandas,numpy,jupyter,scikitlearn,tensorflow,plotly)
+
+SQL · Keras · statsmodels
+
+**Data Engineering, Backend & Cloud**
+
+![Skills](https://go-skill-icons.vercel.app/api/icons?i=fastapi,postgresql,supabase,gcp,bigquery,docker)
+
+REST APIs · Alembic · Database Migrations
+
+**Development & Testing**
+
+![Skills](https://go-skill-icons.vercel.app/api/icons?i=git,github,pytest)
+
+uv · Git Workflows · Unit Testing
+
+**Additional Project Technologies**
+
+![Skills](https://go-skill-icons.vercel.app/api/icons?i=react,typescript,vite,streamlit)
+
+### Featured Projects
+
+| Project | Description |
+| --- | --- |
+| **HibiGo** | Japanese language learning app with a FastAPI backend, PostgreSQL and Supabase authentication. |
+| **Stockwise** | Retail inventory forecasting project using Python, SQL and Google Cloud BigQuery. |
+| **Sonara** | AI-powered audio source separation project focused on separating two overlapping speakers. |
